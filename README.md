@@ -35,6 +35,12 @@ Java is a fast, capable language hidden under twenty years of build-tool and fra
 
 ## Usage
 
+Install [ja](https://github.com/xgrimauu/ja) on macOS or Linux with JDK 25 if it is not installed yet:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/xgrimauu/ja/main/install.sh | sh
+```
+
 Add `ja-arch` as a test-only dependency so it stays out of production runs and fat JARs:
 
 ```sh
