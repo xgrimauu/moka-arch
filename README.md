@@ -16,6 +16,8 @@ The `ja` ecosystem grows as small, focused, reflection-free Java 25 source libra
 
 Because `ja-arch` is one plain Java 25 file with zero dependencies outside `java.base`, you can also copy or compile [Arch.java](src/main/arch/Arch.java) in any Java 25 project without adopting `ja`.
 
+Read [MANIFESTO.md](https://github.com/xgrimauu/ja/blob/main/MANIFESTO.md) for the full design philosophy and [docs/agents.md](https://github.com/xgrimauu/ja/blob/main/docs/agents.md) for idiomatic `ja` patterns when working with coding agents.
+
 ## The ja manifesto
 
 Java is a fast, capable language hidden under twenty years of build-tool and framework cargo cult. Modern OpenJDK starts in under 100 milliseconds and ships records, sealed interfaces, pattern matching, virtual threads, `HttpServer`, `HttpClient`, and `java.lang.classfile` in the standard library.
