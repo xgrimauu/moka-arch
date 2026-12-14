@@ -28,6 +28,23 @@ class ArchitectureTest {
                 .mustNotDependOn("..infra..", "com.mongodb..", "org.springframework..")
                 .check();
     }
+
+    void testControllersDoNotReturnDomainTypes() {
+        // Checks direct returns, generic wrappers like List<UserRole>, and nested fields of returned types by default.
+        Arch.of(App.class)
+                .classesAnnotatedWith(RestController.class)
+                .publicMethods()
+                .mustNotReturn("..domain..")
+                .check();
+
+        // Pass includeNested(false) to inspect only the method's direct and generic return types.
+        Arch.of(App.class)
+                .classesIn("..controller..")
+                .publicMethods()
+                .includeNested(false)
+                .mustNotReturn("..domain..")
+                .check();
+    }
 }
 ```
 
