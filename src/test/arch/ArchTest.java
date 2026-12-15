@@ -33,7 +33,7 @@ class ArchTest {
         assert !Arch.matches("com.example.Foo", null);
     }
 
-    void testJaArchItselfUsesNoReflection() {
+    void testMokaArchItselfUsesNoReflection() {
         assert !SELF.nodes().isEmpty() : "expected compiled Arch classes";
 
         SELF.allClasses()
