@@ -44,7 +44,7 @@ curl -fsSL https://raw.githubusercontent.com/xgrimauu/moka/main/install.sh | sh
 Add `moka-arch` as a test-only dependency so it stays out of production runs and fat JARs:
 
 ```sh
-moka add --test github.com/xgrimauu/moka-arch@v0.1.0
+moka add --test github.com/xgrimauu/moka-arch@v0.2.0
 ```
 
 For local development against a sibling checkout:
